@@ -2,8 +2,8 @@ Welcome to the HaarCascdadeTrainer wiki!
 <h1>How to install it.</h1>
 
 1. For now we need to build it manually.
-2. 'sudo apt-get install libopencv-dev python-opencv', I personally build it manually so I am not get the binary file of it.
-3. 'pip install requirements.txt'
+2. `sudo apt-get install libopencv-dev python-opencv`, I personally build it manually so I am not get the binary file of it.
+3. `pip install requirements.txt`
 4. `python main.py` on the repository.
 
 Deployment Improvement:
